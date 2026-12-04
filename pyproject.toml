@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alignment-and-invention-kit"
+version = "0.1.0"
+description = "Finite decision models for reference alignment and concept promotion"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Chengyi Liang"}]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+release = ["pytest>=7", "matplotlib>=3.7", "pillow>=10", "setuptools>=77", "wheel"]
+
+[project.scripts]
+alignment-invention = "alignment_and_invention_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

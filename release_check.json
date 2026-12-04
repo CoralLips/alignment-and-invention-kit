@@ -1,0 +1,48 @@
+{
+  "figures": {
+    "alignment_prices.png": {
+      "dpi": 300,
+      "pixels": [
+        3240,
+        1305
+      ],
+      "sha256": "e398c5e4e2905dcc1cd8e02f72cba71eed2ce3704f2f3b5d07ba8ae484c292a6"
+    },
+    "invention_frontiers.png": {
+      "dpi": 300,
+      "pixels": [
+        4020,
+        1395
+      ],
+      "sha256": "fce2b13a60c08f3f3d556cb2971810997a5342f07a1d21bf7adfacb55925498a"
+    }
+  },
+  "installed_console_entry_point": true,
+  "members": [
+    "alignment_and_invention_kit-0.1.0.dist-info/METADATA",
+    "alignment_and_invention_kit-0.1.0.dist-info/RECORD",
+    "alignment_and_invention_kit-0.1.0.dist-info/WHEEL",
+    "alignment_and_invention_kit-0.1.0.dist-info/entry_points.txt",
+    "alignment_and_invention_kit-0.1.0.dist-info/licenses/LICENSE",
+    "alignment_and_invention_kit-0.1.0.dist-info/top_level.txt",
+    "alignment_and_invention_kit/__init__.py",
+    "alignment_and_invention_kit/alignment.py",
+    "alignment_and_invention_kit/cli.py",
+    "alignment_and_invention_kit/invention.py"
+  ],
+  "numerics": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "runtime_dependencies": [
+    "numpy>=1.24",
+    "scipy>=1.10"
+  ],
+  "tests": {
+    "installed": 237,
+    "source": 237
+  },
+  "two_clean_builds_identical": true,
+  "wheel": "alignment_and_invention_kit-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "54b6170e6d501808400a142ccdc844cd10d22ed376e67f73fc1b40e94b3c2d93"
+}
