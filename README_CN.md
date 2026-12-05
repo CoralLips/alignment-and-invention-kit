@@ -51,4 +51,4 @@ python examples/paired_checks.py
 
 `alignment-invention retrieve FILE.json` 读取含 `owners`、`name_matches`、`field_matches`、`background_probs` 和 `alpha` 的请求。JSON 中对象名用字符串，零质量的对数输出为 null。`python -B verify_toolkit.py` 会独立构建两次，对源码、已安装 wheel、命令行及示例做复验。开发依赖可随 `.[release]` 安装。
 
-代码按 MIT 发布。引用可写 Chengyi Liang，*Alignment Without a Dictionary* v1.1，以及 *When to Invent a Concept* 的 Wave 7 数学模型。配套的 *The Price of Diagnosis* v1.2 讨论另一类干预价格。[MIT 许可](LICENSE) · [English README](README.md) · [可运行示例](examples/paired_checks.py)
+代码按 MIT 发布。对应论文：Chengyi Liang，*Alignment Without a Dictionary* v1.1（Paper 4，[https://doi.org/10.5281/zenodo.24850818](https://doi.org/10.5281/zenodo.24850818)），以及 *When to Invent a Concept* v1.1（Paper 5，[https://doi.org/10.5281/zenodo.24850828](https://doi.org/10.5281/zenodo.24850828)）。配套论文：*The Price of Diagnosis* v1.3（Paper 3，[https://doi.org/10.5281/zenodo.24850738](https://doi.org/10.5281/zenodo.24850738)）及 Paper 1（[https://doi.org/10.5281/zenodo.24460714](https://doi.org/10.5281/zenodo.24460714)）。[MIT 许可](LICENSE) · [English README](README.md) · [可运行示例](examples/paired_checks.py)
